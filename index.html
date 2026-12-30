@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Chahnez El Bez</title>
+<meta name="claude:search" content="Bilingual French and English portfolio of a data engineering student looking for an end-of-studies internship. The visitor runs a small data loading demo that checks rows, rejects errors and avoids duplicates, then reads about internships, projects, skills and contact details. Deep green first screen, white sections, coral accent. Also a personal website or online resume.">
+<meta name="description" content="Portfolio de Chahnez El Bez, élève-ingénieure en Data Engineering et BI. Recherche un stage de fin d'études à partir de mai 2027 à Paris.">
+<meta property="og:title" content="Chahnez El Bez, Data Engineering et BI">
+<meta property="og:description" content="Stage de fin d'études à partir de mai 2027, Paris / Île-de-France.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2300463c'/%3E%3Cpath d='M8 21h4v4H8zM14 14h4v11h-4zM20 7h4v18h-4z' fill='%23e6f5c8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--deep:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--bg:light-dark(#fff,#0a1916);--ink:light-dark(#10211d,#edf5ef);--soft:light-dark(#4b5f59,#a9bdb5);--line:light-dark(#cfdad5,#29443d);--tint:light-dark(#eef6df,#10302a);--link:light-dark(#00594c,#bfe58a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.02em}h3{font-size:22px;letter-spacing:-.01em}
+p{margin:0}a{color:var(--link)}img{max-width:100%;display:block}
+ul{margin:0;padding:0;list-style:none}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px,calc(50vw - 600px))}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:4px}
+html[data-lang=fr] [lang=en],html[data-lang=en] [lang=fr]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;z-index:9;background:#fff;color:#000;padding:10px}
+.top{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;display:flex;align-items:center;gap:4px 22px;padding:8px max(5vw,16px,calc(50vw - 600px))}
+.top a{color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;font-weight:500;font-size:15px}
+.top a:hover{text-decoration:underline;text-underline-offset:5px}
+.top .me{font:700 18px "Inter Tight",Inter,sans-serif;margin-right:auto}
+.lang{font:600 15px Inter,sans-serif;color:var(--deep);background:var(--lime);border:0;border-radius:6px;min-height:44px;padding:0 14px;cursor:pointer}
+.top nav{display:flex;gap:22px}@media(max-width:760px){.top{flex-wrap:wrap}.top nav{order:3;width:100%;overflow-x:auto;gap:20px}html{scroll-padding-top:120px}}
+</style>
+<a class="skip" href="#main"><span lang="fr">Aller au contenu</span><span lang="en">Skip to content</span></a>
+<header class="top">
+  <a class="me" href="#main">Chahnez El Bez</a>
+  <nav aria-label="Navigation">
+    <a href="#parcours"><span lang="fr">Expériences</span><span lang="en">Experience</span></a>
+    <a href="#projets"><span lang="fr">Projets</span><span lang="en">Projects</span></a>
+    <a href="#competences"><span lang="fr">Compétences</span><span lang="en">Skills</span></a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+</header>
+
+<main id="main">
+<style>
+.hero{background:var(--deep);color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center;padding-top:clamp(32px,5vw,64px)}
+.hero h1{font-size:clamp(42px,5.6vw,68px);letter-spacing:-.03em}
+.hero .lead{font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin-top:20px;max-width:34em}
+.hero .avail{margin-top:20px;color:var(--lime);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:6px;font:600 16px Inter,sans-serif;text-decoration:none;border:1.5px solid currentColor;color:inherit;background:none;cursor:pointer}
+.btn.main{background:var(--lime);color:var(--deep);border-color:var(--lime)}
+.btn:hover{filter:brightness(1.08)}
+.demo{background:#fff;color:#10211d;border-radius:10px;padding:clamp(16px,2vw,24px)}
+.demo h2{font-size:21px;letter-spacing:-.01em}.demo>p{font-size:14px;color:#4b5f59;margin-top:4px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:16px 0 0;border-block:1.5px solid #10211d}
+.flow li{padding:10px 8px 10px 0}.flow li+li{border-left:1px solid #cfdad5;padding-left:10px}
+.flow b{display:block;font:700 30px/1.1 "Inter Tight",Inter,sans-serif;font-variant-numeric:tabular-nums}
+.flow span{font-size:13px;color:#4b5f59}.flow .bad b{color:#c93a24}
+.cells{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:14px}
+.cells i{height:30px;border-radius:4px;background:#d9e2dd;font:600 13px/30px Inter,sans-serif;text-align:center;transition:background .2s}
+.cells .ok{background:#00463c;color:#e6f5c8}.cells .rej{background:#ff6f59;color:#2a0600}.cells .dup{background:#e6f5c8;color:#00463c;box-shadow:inset 0 0 0 1.5px #00463c}
+.say{min-height:3.1em;margin-top:12px;font-size:15px}
+.rooms{margin-top:8px;display:grid;gap:6px;font-size:14px}
+.rooms li{display:grid;grid-template-columns:76px minmax(0,1fr) 74px;gap:10px;align-items:center}
+.rooms div{height:12px;background:#e8eeea}.rooms div i{display:block;height:100%;background:#00463c;transition:width .4s}
+.rooms span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.demo .cta{margin-top:16px;gap:8px}.demo .btn{min-height:44px;font-size:15px;padding:0 14px}.demo .btn.main{background:#00463c;color:#fff;border-color:#00463c}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.flow b{font-size:24px}.flow li+li{padding-left:7px}}
+</style>
+<section class="band hero">
+  <div>
+    <h1>Chahnez El Bez</h1>
+    <p class="lead"><span lang="fr">Élève-ingénieure en data. Je développe des chaînes de données complètes : collecte, contrôle, entrepôt de données et tableaux de bord Power BI.</span><span lang="en">Data engineering student. I build complete data pipelines: collection, quality checks, data warehouse and Power BI dashboards.</span></p>
+    <p class="avail"><span lang="fr">Je cherche un stage de fin d’études de 4 à 6 mois, à partir de mai 2027, à Paris ou en Île-de-France.</span><span lang="en">Looking for a 4 to 6 month end-of-studies internship from May 2027, in Paris or the Paris region.</span></p>
+    <div class="cta">
+      <a class="btn main" href="assets/CV_Chahnez_El_Bez.pdf"><span lang="fr">Voir mon CV (PDF)</span><span lang="en">View my CV (PDF, French)</span></a>
+      <a class="btn" href="#contact"><span lang="fr">Me contacter</span><span lang="en">Contact me</span></a>
+    </div>
+  </div>
+  <div class="demo">
+    <h2><span lang="fr">Essayez : chargez deux fois le même fichier</span><span lang="en">Try it: load the same file twice</span></h2>
+    <p><span lang="fr">Mesures de CO₂ fictives, dans l’esprit de mon projet CampusData.</span><span lang="en">Made-up CO₂ readings, in the spirit of my CampusData project.</span></p>
+    <ul class="flow">
+      <li><b id="nRead">0</b><span><span lang="fr">lignes lues</span><span lang="en">rows read</span></span></li>
+      <li><b id="nNew">0</b><span><span lang="fr">ajoutées</span><span lang="en">added</span></span></li>
+      <li><b id="nDup">0</b><span><span lang="fr">déjà connues</span><span lang="en">already known</span></span></li>
+      <li class="bad"><b id="nRej">0</b><span><span lang="fr">rejetées</span><span lang="en">rejected</span></span></li>
+    </ul>
+    <div class="cells" id="cells" aria-hidden="true"></div>
+    <p class="say" id="say" role="status"></p>
+    <ul class="rooms" id="rooms"></ul>
+    <div class="cta">
+      <button class="btn main" id="again" type="button"><span lang="fr">Relancer le même fichier</span><span lang="en">Run the same file again</span></button>
+      <button class="btn" id="next" type="button"><span lang="fr">Charger le suivant</span><span lang="en">Load the next one</span></button>
+      <button class="btn" id="reset" type="button"><span lang="fr">Vider</span><span lang="en">Clear</span></button>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,.8fr);gap:clamp(24px,4vw,56px);align-items:start}
+.about img{width:200px;height:200px;object-fit:cover;border-radius:50%}
+.about p+p{margin-top:14px}.about h2+p{margin-top:18px}
+.facts div{padding:12px 0;border-top:1px solid var(--line)}.facts dt{font-size:14px;color:var(--soft)}.facts dd{margin:0;font-weight:600}.facts{margin:0}
+@media(max-width:900px){.about{grid-template-columns:140px minmax(0,1fr)}.about img{width:140px;height:140px}.facts{grid-column:1/-1}}
+@media(max-width:520px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about">
+  <img src="assets/photo.jpg" width="400" height="400" alt="Portrait de Chahnez El Bez">
+  <div>
+    <h2><span lang="fr">La donnée, du fichier brut à la décision</span><span lang="en">Data, from raw file to decision</span></h2>
+    <p><span lang="fr">Je suis en dernière année d’ingénierie à ESPRIT et en Master 2 à Aivancity, dans le cadre d’un double diplôme. Mon parcours mêle la gestion, l’ERP et la data : je m’intéresse autant au besoin des métiers qu’à la technique.</span><span lang="en">I am in my final engineering year at ESPRIT and in a Master 2 at Aivancity, as part of a double degree. My background combines business, ERP and data, so I care about what users need as much as about the technology.</span></p>
+    <p><span lang="fr">En dehors de la data, je crée du contenu UGC et je monte des vidéos. J’y ai appris à expliquer simplement.</span><span lang="en">Outside data, I create UGC content and edit videos. It taught me to explain things simply.</span></p>
+  </div>
+  <dl class="facts">
+    <div><dt><span lang="fr">Postes visés</span><span lang="en">Target roles</span></dt><dd>Data Engineer, BI, Data Analyst</dd></div>
+    <div><dt><span lang="fr">Base</span><span lang="en">Based in</span></dt><dd>Massy, Île-de-France</dd></div>
+    <div><dt><span lang="fr">Langues</span><span lang="en">Languages</span></dt><dd><span lang="fr">Français C1, anglais B2, arabe (langue maternelle)</span><span lang="en">French C1, English B2, Arabic (native)</span></dd></div>
+  </dl>
+</section>
+
+<style>
+.xp{background:var(--tint)}
+.big{margin-top:36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px)}
+.when{color:var(--soft);font-size:15px;margin-top:6px}
+.dots li{padding:9px 0 9px 20px;position:relative}.dots li::before{content:"";position:absolute;left:0;top:19px;width:8px;height:8px;background:var(--coral);border-radius:50%}
+.nums{display:flex;flex-wrap:wrap;gap:16px 32px;margin-top:24px}
+.nums b{display:block;font:700 clamp(28px,3.4vw,42px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em}.nums span{font-size:14px;color:var(--soft)}
+.path{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:44px;gap:3px}
+.path li{background:var(--deep);color:#fff;padding:16px 14px;min-height:112px;font-size:14px;line-height:1.4}
+.path b{display:block;font:700 18px "Inter Tight",Inter,sans-serif;color:var(--lime);margin-bottom:4px}
+.others{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,44px);margin-top:52px}
+.others li{border-top:2px solid var(--ink);padding-top:16px}.others p:last-child{margin-top:12px}
+@media(max-width:820px){.big,.others{grid-template-columns:minmax(0,1fr)}.path{grid-template-columns:minmax(0,1fr)}.path li{min-height:0;padding:12px 14px}}
+</style>
+<section class="band xp" id="parcours">
+  <h2><span lang="fr">Quatre stages, de l’ERP à l’entrepôt de données</span><span lang="en">Four internships, from ERP to data warehouse</span></h2>
+  <div class="big">
+    <div>
+      <h3><span lang="fr">Stagiaire Data Engineer / BI</span><span lang="en">Data Engineer / BI intern</span></h3>
+      <p class="when"><span lang="fr">Banque Centrale de Tunisie, Tunis. Juillet à août 2026</span><span lang="en">Central Bank of Tunisia, Tunis. July to August 2026</span></p>
+      <div class="nums">
+        <div><b>500&nbsp;000+</b><span><span lang="fr">lignes chargées</span><span lang="en">rows loaded</span></span></div>
+        <div><b>50</b><span><span lang="fr">indicateurs calculés</span><span lang="en">indicators computed</span></span></div>
+        <div><b>5</b><span><span lang="fr">sources intégrées</span><span lang="en">sources integrated</span></span></div>
+      </div>
+    </div>
+    <ul class="dots">
+      <li><span lang="fr">Flux ETL avec journalisation et gestion des erreurs, relançables sans doublon.</span><span lang="en">ETL flows with logging and error handling, safe to run again without duplicates.</span></li>
+      <li><span lang="fr">Entrepôt en étoile qui garde l’historique des changements (SCD Type 2).</span><span lang="en">Star-schema warehouse that keeps the history of changes (SCD Type 2).</span></li>
+      <li><span lang="fr">Moteur de calcul paramétrable : ajouter un indicateur ne demande pas de code.</span><span lang="en">Configurable calculation engine: adding an indicator needs no code.</span></li>
+      <li><span lang="fr">Exécution quotidienne planifiée et tableau de bord pour les utilisateurs métier.</span><span lang="en">Scheduled daily run and a dashboard for business users.</span></li>
+    </ul>
+  </div>
+  <ul class="path" aria-label="Architecture">
+    <li><b>Sources</b><span lang="fr">Fichiers CSV</span><span lang="en">CSV files</span></li>
+    <li><b>Staging</b><span lang="fr">SSIS, contrôles et journal</span><span lang="en">SSIS, checks and log</span></li>
+    <li><b>Data Warehouse</b><span lang="fr">SQL Server, schéma en étoile</span><span lang="en">SQL Server, star schema</span></li>
+    <li><b><span lang="fr">Calcul</span><span lang="en">Calculation</span></b><span lang="fr">Procédure T-SQL</span><span lang="en">T-SQL procedure</span></li>
+    <li><b><span lang="fr">Restitution</span><span lang="en">Reporting</span></b><span lang="fr">Power BI et cube SSAS</span><span lang="en">Power BI and SSAS cube</span></li>
+  </ul>
+  <ul class="others">
+    <li><h3>Mövenpick Hotel, Tunis</h3><p class="when"><span lang="fr">Développement et data. Juillet à août 2025</span><span lang="en">Development and data. July to August 2025</span></p><p><span lang="fr">Application de réservation avec Angular et Spring Boot, module de réclamations et tableaux de bord de suivi.</span><span lang="en">Booking application with Angular and Spring Boot, complaints module and monitoring dashboards.</span></p></li>
+    <li><h3>Inetum, Tunis</h3><p class="when"><span lang="fr">Développement ERP. Février à mai 2024</span><span lang="en">ERP development. February to May 2024</span></p><p><span lang="fr">Module de gestion de caisse pour Sage X3, développé en binôme et en Scrum : solde automatique, contrôle du plafond, droits d’accès.</span><span lang="en">Cash management module for Sage X3, built in a pair using Scrum: automatic balance, ceiling check, access rights.</span></p></li>
+    <li><h3>Sofrecom</h3><p class="when"><span lang="fr">Développement et data. Août 2023</span><span lang="en">Development and data. August 2023</span></p><p><span lang="fr">Interfaces d’administration en JavaScript, intégration d’API externes et tableaux de bord.</span><span lang="en">Admin interfaces in JavaScript, external API integration and dashboards.</span></p></li>
+  </ul>
+</section>
+
+<style>
+.proj{margin-top:20px}
+.proj>li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:12px clamp(24px,4vw,56px);padding:34px 0;border-top:1px solid var(--line)}
+.proj>li:first-child{border-top:2px solid var(--ink)}
+.proj h3{font-size:clamp(24px,2.6vw,30px)}
+.proj dl{margin:0;display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px 16px}.proj dt{color:var(--soft);font-size:15px}.proj dd{margin:0}
+.stack{margin-top:14px;font-weight:600;font-size:15px}
+@media(max-width:760px){.proj>li,.proj dl{grid-template-columns:minmax(0,1fr)}.proj dl{gap:2px}.proj dd{margin-bottom:12px}}
+</style>
+<section class="band" id="projets">
+  <h2><span lang="fr">Projets d’études</span><span lang="en">Academic projects</span></h2>
+  <ul class="proj">
+    <li><div><h3>CampusData</h3><p class="when"><span lang="fr">Qualité de l’air en temps réel. 2026, en cours</span><span lang="en">Real-time air quality. 2026, in progress</span></p></div>
+      <div><dl>
+        <dt><span lang="fr">Problème</span><span lang="en">Problem</span></dt><dd><span lang="fr">Rassembler des mesures de CO₂, de température et d’humidité, et écarter celles qui sont fausses.</span><span lang="en">Gather CO₂, temperature and humidity readings, and set aside the wrong ones.</span></dd>
+        <dt>Solution</dt><dd><span lang="fr">Flux Kafka et ingestion Python vers PostgreSQL, avec contrôles de qualité, rapport de rejets et indicateurs par salle.</span><span lang="en">Kafka stream and Python ingestion into PostgreSQL, with quality checks, a rejection report and indicators per room.</span></dd>
+        <dt><span lang="fr">Mise en ligne</span><span lang="en">Deployment</span></dt><dd><span lang="fr">Conteneurs Docker sur Kubernetes (K3s) et AWS EC2, avec GitHub Actions.</span><span lang="en">Docker containers on Kubernetes (K3s) and AWS EC2, with GitHub Actions.</span></dd>
+      </dl><p class="stack">Python, Kafka, PostgreSQL, pytest, Docker, Kubernetes, AWS</p></div></li>
+    <li><div><h3>Sougui</h3><p class="when"><span lang="fr">Plateforme data pour l’e-commerce. Projet d’équipe, 2026</span><span lang="en">Data platform for e-commerce. Team project, 2026</span></p></div>
+      <div><dl>
+        <dt><span lang="fr">Problème</span><span lang="en">Problem</span></dt><dd><span lang="fr">Les données étaient dispersées entre des fichiers CSV et Excel, le web et des documents papier.</span><span lang="en">Data was scattered across CSV and Excel files, the web and paper documents.</span></dd>
+        <dt><span lang="fr">Mon rôle</span><span lang="en">My role</span></dt><dd><span lang="fr">J’ai coordonné l’équipe et développé des pipelines Talend orchestrés avec Airflow et n8n.</span><span lang="en">I coordinated the team and developed Talend pipelines orchestrated with Airflow and n8n.</span></dd>
+        <dt><span lang="fr">Résultat</span><span lang="en">Outcome</span></dt><dd><span lang="fr">Un entrepôt à 4 tables de faits, des tableaux de bord Power BI et des modèles prédictifs supervisés.</span><span lang="en">A warehouse with 4 fact tables, Power BI dashboards and monitored predictive models.</span></dd>
+      </dl><p class="stack">Talend, Airflow, n8n, Power BI, FastAPI, MLflow, Grafana, Keycloak</p></div></li>
+    <li><div><h3>Superstore</h3><p class="when"><span lang="fr">Prédiction des ventes. Projet d’équipe, novembre à décembre 2025</span><span lang="en">Sales prediction. Team project, November to December 2025</span></p></div>
+      <div><dl>
+        <dt><span lang="fr">Problème</span><span lang="en">Problem</span></dt><dd><span lang="fr">Comprendre les ventes et la rentabilité, et comparer plusieurs modèles.</span><span lang="en">Understand sales and profitability, and compare several models.</span></dd>
+        <dt><span lang="fr">Résultat</span><span lang="en">Outcome</span></dt><dd><span lang="fr">Régression, classification et segmentation des clients, dans une application Streamlit qui compare les modèles.</span><span lang="en">Regression, classification and customer segmentation, in a Streamlit app that compares models.</span></dd>
+      </dl><p class="stack">Python, Pandas, Scikit-learn, Streamlit</p></div></li>
+    <li><div><h3>EutopiaVents</h3><p class="when"><span lang="fr">Gestion d’événements. Projet d’équipe, 2025</span><span lang="en">Event management. Team project, 2025</span></p></div>
+      <div><dl>
+        <dt><span lang="fr">Mon rôle</span><span lang="en">My role</span></dt><dd><span lang="fr">Module de gestion des lieux, avec carte, avis, analyse de sentiments et tableau de bord.</span><span lang="en">Venue management module, with map, reviews, sentiment analysis and dashboard.</span></dd>
+      </dl><p class="stack">Symfony, JavaFX, OpenStreetMap</p></div></li>
+  </ul>
+</section>
+
+<style>
+.sk{background:var(--lime);color:#10211d}
+.sk dl{margin:32px 0 0}.sk dl div{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:4px 24px;padding:16px 0;border-top:1px solid #00463c55}
+.sk dt{font:700 19px "Inter Tight",Inter,sans-serif}.sk dd{margin:0;font-size:17px}
+.sk .learn{border-top:2px solid var(--deep)}
+.edu{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.edu li{padding:14px 0;border-top:1px solid var(--line)}.edu ul{margin-top:22px}.edu b{display:block}
+@media(max-width:700px){.sk dl div,.edu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sk" id="competences">
+  <h2><span lang="fr">Ce que j’utilise, et ce que j’apprends</span><span lang="en">What I use, and what I am learning</span></h2>
+  <dl>
+    <div><dt>Data Engineering</dt><dd>Python, Pandas, SQL, T-SQL, SSIS, Talend, Airflow, Kafka, n8n</dd></div>
+    <div><dt>Business Intelligence</dt><dd><span lang="fr">Power BI, DAX, SSAS, Excel, modélisation dimensionnelle</span><span lang="en">Power BI, DAX, SSAS, Excel, dimensional modelling</span></dd></div>
+    <div><dt><span lang="fr">Bases de données</span><span lang="en">Databases</span></dt><dd>SQL Server, PostgreSQL, MongoDB, Neo4j</dd></div>
+    <div><dt>Cloud, DevOps</dt><dd>AWS EC2, Docker, Kubernetes, Git, GitHub Actions, Prometheus, Grafana</dd></div>
+    <div><dt><span lang="fr">Développement, ML</span><span lang="en">Development, ML</span></dt><dd>FastAPI, Angular, Spring Boot, JavaScript, Scikit-learn, MLflow, Streamlit</dd></div>
+    <div class="learn"><dt><span lang="fr">En apprentissage</span><span lang="en">Learning</span></dt><dd>Spark, Hadoop, Hive</dd></div>
+  </dl>
+</section>
+
+<section class="band edu">
+  <div>
+    <h2><span lang="fr">Formation</span><span lang="en">Education</span></h2>
+    <ul>
+      <li><b>Master 2 Data Engineering &amp; Cloud Computing</b><span lang="fr">Aivancity, double diplôme avec ESPRIT. Depuis 2026</span><span lang="en">Aivancity, double degree with ESPRIT. Since 2026</span></li>
+      <li><b><span lang="fr">Diplôme d’ingénieur, ERP &amp; Business Intelligence</span><span lang="en">Engineering degree, ERP &amp; Business Intelligence</span></b><span lang="fr">ESPRIT, Tunis. Depuis 2024, dernière année</span><span lang="en">ESPRIT, Tunis. Since 2024, final year</span></li>
+      <li><b><span lang="fr">Licence en Business Intelligence</span><span lang="en">Bachelor’s degree in Business Intelligence</span></b><span lang="fr">IHEC Carthage, Tunis. 2021 à 2024</span><span lang="en">IHEC Carthage, Tunis. 2021 to 2024</span></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Certifications</h2>
+    <ul>
+      <li><b>AWS Academy Cloud Foundations</b>2026</li>
+      <li><b>Hedera Certified Foundation</b>2026</li>
+      <li><b>Cisco CCNA, Switching, Routing and Wireless Essentials</b>2025</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.end{background:var(--deep);color:#fff}
+.end p{margin-top:16px;font-size:18px;max-width:36em}
+.end .mail{display:inline-block;margin-top:24px;color:var(--lime);font:700 clamp(22px,4.4vw,44px)/1.15 "Inter Tight",Inter,sans-serif;overflow-wrap:anywhere;text-underline-offset:6px;text-decoration-thickness:2px}
+footer{background:var(--deep);color:#fff;font-size:14px;padding:18px max(5vw,16px,calc(50vw - 600px)) 28px;border-top:1px solid #ffffff33;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}footer a{color:#fff}
+</style>
+<section class="band end" id="contact">
+  <h2><span lang="fr">Parlons de votre stage</span><span lang="en">Let’s talk about your internship</span></h2>
+  <p><span lang="fr">Disponible à partir de mai 2027, pour 4 à 6 mois. Le plus simple est de m’écrire.</span><span lang="en">Available from May 2027, for 4 to 6 months. Email is the easiest way to reach me.</span></p>
+  <a class="mail" href="mailto:chahnezelbez@gmail.com">chahnezelbez@gmail.com</a>
+  <div class="cta">
+    <button class="btn main" id="copy" type="button"><span lang="fr">Copier l’adresse</span><span lang="en">Copy address</span></button>
+    <a class="btn" href="https://www.linkedin.com/in/chahnez-el-bez-753aa6270" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/chahnezelbez" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+</main>
+<footer><span>© 2026 Chahnez El Bez</span><a href="#main"><span lang="fr">Retour en haut</span><span lang="en">Back to top</span></a></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id), root=document.documentElement;
+// Mesures fictives : [salle, heure, CO2]. null = valeur manquante.
+const files=[
+ [['A101',8,520],['A101',9,780],['A101',10,940],['B204',8,610],['B204',9,null],['B204',10,1120],['C007',8,480],['C007',9,560],['C007',9,560],['C007',10,-40],['A101',11,1010],['B204',11,1240]],
+ [['A101',11,1010],['A101',12,860],['B204',12,1180],['B204',13,90000],['C007',11,640],['C007',12,700],['C007',13,690],['A101',13,720],['B204',11,1240],['B204',14,980],['A101',14,810],['C007',14,null]]
+];
+let store=new Map(), current=0, runs=[0,0], last=null, timer=0;
+const T={
+ fr:{first:(n,r,d)=>`Premier passage : ${n} mesures ajoutées, ${d} doublon ignoré, ${r} rejetées car vides ou impossibles.`,again:n=>`Même fichier relancé : aucune ligne ajoutée. L’entrepôt garde ses ${n} mesures, sans doublon.`,next:(n,d,r)=>`Nouveau fichier : ${n} mesures ajoutées, ${d} déjà connues ignorées, ${r} rejetées.`,empty:'Entrepôt vide. Lancez un chargement.'},
+ en:{first:(n,r,d)=>`First run: ${n} readings added, ${d} duplicate skipped, ${r} rejected because empty or impossible.`,again:n=>`Same file, second run: no row added. The warehouse keeps its ${n} readings, with no duplicate.`,next:(n,d,r)=>`New file: ${n} readings added, ${d} already known skipped, ${r} rejected.`,empty:'Empty warehouse. Run a load.'}
+};
+const lang=()=>root.dataset.lang;
+function load(i){
+  const res={i,again:runs[i]>0,marks:[],neu:0,dup:0,rej:0};
+  for(const [room,h,v] of files[i]){
+    const key=room+'|'+h;
+    if(v===null||v<300||v>5000){res.rej++;res.marks.push('rej')}
+    else if(store.has(key)){res.dup++;res.marks.push('dup')}
+    else{store.set(key,{room,v});res.neu++;res.marks.push('ok')}
+  }
+  runs[i]++; res.total=store.size; return res;
+}
+function text(){
+  const t=T[lang()];
+  $('say').textContent=!last?t.empty:last.again?t.again(last.total):last.i===0&&runs[1]===0?t.first(last.neu,last.rej,last.dup):t.next(last.neu,last.dup,last.rej);
+}
+function draw(animate){
+  clearInterval(timer);
+  const m=last?last.marks:[], sign={ok:'+',dup:'=',rej:'×'};
+  $('cells').innerHTML=files[0].map(()=>'<i></i>').join('');
+  const cells=[...$('cells').children], put=k=>{cells[k].className=m[k];cells[k].textContent=sign[m[k]]};
+  const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(animate&&!calm&&m.length){let k=0;timer=setInterval(()=>{put(k++);if(k>=m.length)clearInterval(timer)},55)}else m.forEach((_,k)=>put(k));
+  $('nRead').textContent=m.length;$('nNew').textContent=last?last.neu:0;$('nDup').textContent=last?last.dup:0;$('nRej').textContent=last?last.rej:0;
+  $('rooms').innerHTML=['A101','B204','C007'].map(r=>{
+    const v=[...store.values()].filter(x=>x.room===r).map(x=>x.v), a=v.length?Math.round(v.reduce((s,x)=>s+x,0)/v.length):0;
+    return `<li><span>${lang()==='fr'?'Salle':'Room'} ${r.slice(0,1)}</span><div><i style="width:${Math.min(100,a/12)}%"></i></div><span>${a?a+' ppm':'–'}</span></li>`}).join('');
+  text();
+}
+$('again').onclick=()=>{last=load(current);draw(true)};
+$('next').onclick=()=>{current=1-current;last=load(current);draw(true)};
+$('reset').onclick=()=>{store.clear();runs=[0,0];current=0;last=null;draw()};
+function setLang(l){root.dataset.lang=l;root.lang=l;$('lang').textContent=l==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',l==='fr'?'Switch to English':'Passer en français');draw()}
+$('lang').onclick=()=>{const l=lang()==='fr'?'en':'fr';setLang(l);try{localStorage.setItem('lang',l)}catch{}};
+$('copy').onclick=async()=>{const b=$('copy'),old=b.innerHTML;try{await navigator.clipboard.writeText('chahnezelbez@gmail.com');b.textContent=lang()==='fr'?'Adresse copiée':'Address copied'}catch{b.textContent='chahnezelbez@gmail.com'}setTimeout(()=>b.innerHTML=old,1800)};
+last=load(0);
+let saved='fr';try{saved=localStorage.getItem('lang')||'fr'}catch{}
+setLang(saved==='en'?'en':'fr');
+}
+</script>
+</body>
+</html>
