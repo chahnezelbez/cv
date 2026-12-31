@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Chahnez El Bez</title>
-<meta name="claude:search" content="Bilingual French and English portfolio of a data engineering student looking for an end-of-studies internship. The first screen shows an animated data pipeline whose steps can be clicked to see where each tool was used. Then internships, projects with small animated drawings, and a skill explorer. Soft plum and honey on pale grounds. Also a personal website or online resume.">
+<meta name="claude:search" content="Bilingual French and English portfolio of a data engineering student looking for an end-of-studies internship. The first screen shows three real internship and project stories, each with its result and an animated diagram of how the data flows. Then internships, projects with small animated drawings, and a skill explorer. Soft plum and honey on pale grounds. Also a personal website or online resume.">
 <meta name="description" content="Portfolio de Chahnez El Bez, élève-ingénieure en Data Engineering et BI. Recherche un stage de fin d'études à partir de mai 2027 à Paris.">
 <meta property="og:title" content="Chahnez El Bez, Data Engineering et BI">
 <meta property="og:description" content="Stage de fin d'études à partir de mai 2027, Paris / Île-de-France.">
@@ -41,7 +41,7 @@ html[data-lang=fr] [lang=en],html[data-lang=en] [lang=fr]{display:none!important
 @media(max-width:760px){.top{flex-wrap:wrap}.top nav{order:3;width:100%;overflow-x:auto;gap:clamp(10px,3.6vw,20px)}.top nav a{font-size:15px}.cta .btn{padding:0 15px;font-size:16px}html{scroll-padding-top:102px}}
 
 /* accueil */
-.hero{background:var(--ice);padding-top:clamp(28px,3.4vw,52px);padding-bottom:clamp(36px,4vw,60px)}
+.hero{background:var(--ice);padding-top:clamp(24px,2.5vw,40px);padding-bottom:clamp(36px,4vw,60px)}
 .intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px clamp(28px,5vw,80px);align-items:center}
 .id{display:flex;align-items:center;gap:clamp(18px,2.4vw,34px)}
 .face{flex:none;width:clamp(116px,13.5vw,184px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:5px solid #fff;outline:2px solid var(--sky)}
@@ -54,31 +54,40 @@ html[data-lang=fr] [lang=en],html[data-lang=en] [lang=fr]{display:none!important
 .btn{color:var(--deep);border-color:var(--sky)}.btn.main{background:var(--blue);border-color:var(--blue);color:#fff}
 .btn.main:hover{background:var(--deep);border-color:var(--deep)}.btn:not(.main):hover{background:#fff;border-color:var(--blue)}
 
-/* pipeline */
-.pipe{position:relative;margin-top:clamp(28px,3.6vw,52px)}
+/* trois histoires */
+.show{margin-top:clamp(22px,2vw,28px)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px 28px;border-bottom:1.5px solid var(--line)}
+.tab{position:relative;border:0;background:none;padding:0 0 4px;min-height:46px;font-weight:600;font-size:17px;color:var(--soft);cursor:pointer;text-align:left}
+.tab:hover{color:var(--deep)}.tab[aria-pressed=true]{color:var(--deep)}
+.tab::after{content:"";position:absolute;left:0;right:0;bottom:-1.5px;height:4px;background:var(--pink);transform:scaleX(0);transform-origin:left}
+.tab[aria-pressed=true]::after{transform:none}.auto .tab[aria-pressed=true]::after{animation:turn 9s linear both}@keyframes turn{from{transform:scaleX(0)}}
+.result{margin-top:16px;font-weight:680;font-stretch:110%;font-size:clamp(22px,2.2vw,31px);line-height:1.2;letter-spacing:-.015em;color:var(--deep);text-wrap:balance}
+.result mark{background:linear-gradient(transparent 62%,var(--pink) 62%,var(--pink) 92%,transparent 92%);color:inherit}
+.pipe{position:relative;margin-top:14px}
 .pipe canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.stages{position:relative;display:grid;grid-template-columns:1fr 1fr 1.25fr 1fr;gap:0 clamp(48px,8vw,128px);min-height:290px}
-.stages>li{display:flex;flex-direction:column;justify-content:space-evenly;gap:12px}
-.node{position:relative;min-height:48px;border:1.5px solid var(--sky);border-radius:8px;background:#fff;color:var(--ink);font-weight:600;font-size:17px;padding:6px 14px;cursor:pointer;transition:background-color .2s,color .2s,transform .2s}
-.node:hover{transform:scale(1.04)}
-.node[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
-.node.dw,.node.dw[aria-pressed=true]{min-height:190px;border:0;background:none;padding:0;font-size:19px;display:grid;place-items:center}
+.stages{position:relative;display:grid;grid-template-columns:var(--cols);gap:0 clamp(40px,5.4vw,88px);min-height:226px}
+.stages>li{display:flex;flex-direction:column;justify-content:center;gap:16px}
+.swap .stages,.swap .result,.swap .tell p{animation:swap .45s ease-out}@keyframes swap{from{opacity:0}}
+.stages>li{min-height:226px}
+.node{position:relative;border:1.5px solid var(--sky);border-radius:8px;background:#fff;padding:10px 14px;font-size:15px;line-height:1.35;color:var(--soft)}
+.node b{display:block;font-weight:660;font-size:17px;color:var(--ink)}
+.node.key{border-color:var(--blue);background:var(--blue);color:#fff}.node.key b{color:#fff}
+.node.dw{min-height:178px;border:0;background:none;padding:34px 10px 0;display:flex;flex-direction:column;justify-content:center;text-align:center;color:var(--ink)}
 .node.dw svg{position:absolute;inset:0;width:100%;height:100%}
 .node.dw .cyl{fill:#fff;stroke:var(--blue);stroke-width:2;vector-effect:non-scaling-stroke;transition:fill .2s}
 .node.dw .lvl{fill:var(--sky);opacity:.55;animation:fill 7s ease-in-out infinite alternate}
-.node.dw b{position:relative;font-weight:760;line-height:1.15;padding:0 8px;margin-top:22px}
-.node.dw[aria-pressed=true]{color:var(--ink);background:none}.node.dw[aria-pressed=true] .cyl{stroke-width:3.5}.node.dw[aria-pressed=true] .lvl{opacity:1}
+.node.dw b,.node.dw span{position:relative}
 @keyframes fill{from{transform:translateY(84px)}to{transform:translateY(0)}}
-.tell{display:flex;gap:16px 24px;align-items:flex-start;justify-content:space-between;margin-top:24px;border-top:1.5px solid var(--line);padding-top:16px;min-height:92px}
+.tell{display:flex;gap:12px 32px;align-items:flex-start;justify-content:space-between;margin-top:14px;min-height:56px}
 .tell p{max-width:68ch}.tell p b{font-weight:740}
-.help{flex:none;text-align:right;font-size:15px;color:var(--soft)}.help span{display:block}
+.help{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;margin-top:-9px}.help a{min-height:44px;display:inline-flex;align-items:center;font-weight:660;color:var(--deep);text-decoration-thickness:3px;text-decoration-color:var(--pink)}
 .tiny{padding:0;border:0;background:none;color:var(--blue);text-decoration:underline;text-underline-offset:4px;min-height:44px;cursor:pointer;font-size:15px}
 @media(max-width:760px){
  .intro{grid-template-columns:minmax(0,1fr)}
- .stages{grid-template-columns:minmax(0,1fr);gap:46px;min-height:0}
- .stages>li{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:10px}
- .node{font-size:15px;padding:6px clamp(7px,2.4vw,12px)}.stages>li{flex-wrap:nowrap!important}.node.dw{width:220px;min-height:120px}
- .tell{flex-direction:column;gap:8px;min-height:190px}.help{text-align:left}
+ .stages{grid-template-columns:minmax(0,1fr);gap:40px;min-height:0}
+ .stages>li{flex-direction:row;gap:10px;min-height:0}.node{flex:0 1 auto;font-size:14px;padding:8px 10px;text-align:center}.node b{font-size:15px}.node.dw{width:230px;min-height:128px;padding-top:26px}
+ .tabs{gap:0 18px}.tab{font-size:15px}
+ .tell{flex-direction:column;gap:6px;min-height:0}.help{margin-top:0}
 }
 
 /* à propos */
@@ -130,7 +139,7 @@ html[data-lang=fr] [lang=en],html[data-lang=en] [lang=fr]{display:none!important
 .no{animation:no 6s infinite}@keyframes no{0%,46%{opacity:0;transform:translateY(-46px)}56%{opacity:1;transform:none}59%{transform:translateX(-7px)}62%{transform:translateX(7px)}65%,84%{opacity:1;transform:none}92%,100%{opacity:0;transform:translateY(-46px)}}
 .wave{animation:slide 9s linear infinite}@keyframes slide{to{transform:translateX(-640px)}}
 .wave,.wave *{transform-box:view-box}
-.art:not(.on) *,.pipe.still .lvl{animation-play-state:paused!important}
+.art:not(.on) *,.still .lvl,.still .tab::after{animation-play-state:paused!important}
 
 /* compétences */
 .sk{background:var(--ice);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px clamp(28px,5vw,80px);align-items:start}
@@ -188,16 +197,12 @@ footer{background:var(--deep);border-top:1px solid #ffffff2e;color:#fff;font-siz
       </div>
     </div>
   </div>
-  <div class="pipe" id="pipe">
-    <canvas id="flow" aria-hidden="true"></canvas>
-    <ul class="stages">
-      <li><button class="node" data-n="csv" type="button">CSV</button><button class="node" data-n="xls" type="button">Excel</button><button class="node" data-n="web" type="button"><span lang="fr">Sites web</span><span lang="en">Websites</span></button><button class="node" data-n="cap" type="button"><span lang="fr">Capteurs</span><span lang="en">Sensors</span></button></li>
-      <li><button class="node" data-n="ssis" type="button">SSIS</button><button class="node" data-n="tal" type="button">Talend</button><button class="node" data-n="kaf" type="button">Kafka</button></li>
-      <li><button class="node dw" data-n="dw" type="button"><svg viewBox="0 0 240 200" preserveAspectRatio="none" aria-hidden="true"><clipPath id="tank"><path d="M3 30v140c0 15 52 27 117 27s117-12 117-27V30z"/></clipPath><path class="cyl" d="M2 30v140c0 16 52 28 118 28s118-12 118-28V30"/><g clip-path="url(#tank)"><path class="lvl" d="M0 60c0 16 54 28 120 28s120-12 120-28v200H0z"/></g><ellipse class="cyl" cx="120" cy="30" rx="118" ry="28"/></svg><b><span lang="fr">Entrepôt de données</span><span lang="en">Data warehouse</span></b></button></li>
-      <li><button class="node" data-n="pbi" type="button">Power BI</button><button class="node" data-n="ml" type="button"><span lang="fr">Modèles ML</span><span lang="en">ML models</span></button><button class="node" data-n="api" type="button">API</button></li>
-    </ul>
+  <div class="show" id="show">
+    <div class="tabs" id="tabs"></div>
+    <p class="result" id="result"></p>
+    <div class="pipe" id="pipe"><canvas id="flow" aria-hidden="true"></canvas><ul class="stages" id="stages"></ul></div>
+    <div class="tell"><p id="tell"></p><div class="help"><a id="more" href="#parcours"></a><button class="tiny" id="pause" type="button"></button></div></div>
   </div>
-  <div class="tell"><p id="tell" role="status"></p><div class="help"><span><span lang="fr">Cliquez sur une étape du schéma</span><span lang="en">Click any step of the diagram</span></span><button class="tiny" id="pause" type="button"></button></div></div>
 </section>
 
 <section class="band about">
@@ -239,7 +244,7 @@ footer{background:var(--deep);border-top:1px solid #ffffff2e;color:#fff;font-siz
     <li style="--i:3"><b><span lang="fr">Calcul</span><span lang="en">Calculation</span></b><span lang="fr">Procédure T-SQL</span><span lang="en">T-SQL procedure</span></li>
     <li style="--i:4"><b><span lang="fr">Restitution</span><span lang="en">Reporting</span></b><span lang="fr">Power BI et cube SSAS</span><span lang="en">Power BI and SSAS cube</span></li>
   </ol>
-  <div class="job">
+  <div class="job" id="inetum">
     <div>
       <h3><span lang="fr">Stagiaire développement ERP</span><span lang="en">ERP development intern</span></h3>
       <p class="soft"><span lang="fr">Inetum, Tunis. Février à mai 2024</span><span lang="en">Inetum, Tunis. February to May 2024</span></p>
@@ -273,7 +278,7 @@ footer{background:var(--deep);border-top:1px solid #ffffff2e;color:#fff;font-siz
 <section class="band proj " id="projets">
   <h2><span lang="fr">Projets d’études</span><span lang="en">Academic projects</span></h2>
   <div>
-  <article class="p"><div class="art" id="aSougui" aria-hidden="true"></div><div>
+  <article class="p" id="sougui"><div class="art" id="aSougui" aria-hidden="true"></div><div>
     <h3>Sougui</h3><p class="soft"><span lang="fr">Plateforme data pour l’e-commerce, en équipe de 3. 2026</span><span lang="en">Data platform for e-commerce, team of 3. 2026</span></p>
     <div class="nums"><div><b data-to="6">6</b><span><span lang="fr">décideurs servis</span><span lang="en">decision makers served</span></span></div><div><b data-to="4">4</b><span><span lang="fr">tables de faits</span><span lang="en">fact tables</span></span></div><div><b data-to="24">24</b><span><span lang="fr">routes de prédiction</span><span lang="en">prediction routes</span></span></div></div>
     <dl><dt><span lang="fr">Problème</span><span lang="en">Problem</span></dt><dd><span lang="fr">Les données étaient dispersées entre des fichiers CSV et Excel, des factures scannées lues par OCR et les sites des concurrents.</span><span lang="en">Data was scattered across CSV and Excel files, scanned invoices read by OCR and competitors’ websites.</span></dd>
@@ -341,58 +346,68 @@ const $=id=>document.getElementById(id), root=document.documentElement, all=(q,e
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const en=()=>root.dataset.lang==='en', t=a=>a[en()?1:0];
 
-/* ---------- pipeline ---------- */
-const info={
- csv:['Fichiers CSV',"CSV files","À la Banque Centrale de Tunisie, j’ai intégré 5 sources CSV, soit plus de 500 000 lignes.","At the Central Bank of Tunisia, I integrated 5 CSV sources, more than 500,000 rows."],
- xls:['Excel','Excel',"Pour Sougui, une partie des données venait de fichiers Excel, dont certains remplis par OCR à partir de factures scannées.","For Sougui, part of the data came from Excel files, some of them filled by OCR from scanned invoices."],
- web:['Sites web','Websites',"Pour Sougui, notre équipe a collecté les prix des concurrents par web scraping.","For Sougui, our team collected competitors’ prices by web scraping."],
- cap:['Capteurs','Sensors',"Pour CampusData, en cours : des mesures de qualité de l’air qui arrivent en continu.","For CampusData, in progress: air quality readings that arrive continuously."],
- ssis:['SSIS','SSIS',"Banque Centrale de Tunisie : contrôles, journal et relance sans doublon. Les points roses sont les lignes rejetées.","Central Bank of Tunisia: checks, logging and reruns without duplicates. Pink dots are rejected rows."],
- tal:['Talend','Talend',"Sougui : pipelines des dimensions et des faits, orchestrés par Airflow avec une exécution planifiée chaque semaine.","Sougui: pipelines for dimensions and facts, orchestrated by Airflow with a scheduled weekly run."],
- kaf:['Kafka','Kafka',"CampusData, en cours : un flux continu entre les capteurs et la base PostgreSQL.","CampusData, in progress: a continuous stream between the sensors and the PostgreSQL database."],
- dw:['Entrepôt de données','Data warehouse',"Schéma en étoile sur SQL Server avec historique des changements à la Banque Centrale. Schéma en constellation à 4 tables de faits pour Sougui.","Star schema on SQL Server with change history at the Central Bank. Constellation schema with 4 fact tables for Sougui."],
- pbi:['Power BI','Power BI',"Tableaux de bord pour les utilisateurs métier de la Banque Centrale, et pour chaque décideur de Sougui.","Dashboards for business users at the Central Bank, and for each decision maker at Sougui."],
- ml:['Modèles ML','ML models',"Prédiction, classification et segmentation, pour Superstore et Sougui.","Prediction, classification and segmentation, for Superstore and Sougui."],
- api:['API','API',"Sougui : une API FastAPI qui sert les modèles, surveillée avec Prometheus et Grafana.","Sougui: a FastAPI service that serves the models, monitored with Prometheus and Grafana."]};
-const links=[['csv','ssis'],['csv','tal'],['xls','tal'],['web','tal'],['cap','kaf'],['ssis','dw'],['tal','dw'],['kaf','dw'],['dw','pbi'],['dw','ml'],['dw','api']];
-const pipe=$('pipe'), cv=$('flow'), cx=cv.getContext('2d'), node={};
-all('.node').forEach(b=>node[b.dataset.n]=b);
-const css=n=>getComputedStyle(root).getPropertyValue(n).trim(), C={on:css('--blue'),off:css('--sky'),ok:css('--blue'),no:css('--pink')};
-let sel='dw', geo=[], dots=[], play=!calm, seen=true, raf=0, last=0;
-const near=()=>{const s=new Set([sel]);const up=n=>links.forEach(([a,b])=>{if(b===n&&!s.has(a)){s.add(a);up(a)}});const dn=n=>links.forEach(([a,b])=>{if(a===n&&!s.has(b)){s.add(b);dn(b)}});up(sel);dn(sel);return s};
-let lit=near();
+/* ---------- trois histoires ---------- */
+/* colonnes : [nom fr, nom en, détail fr, détail en, style] ; liens : colonne.ligne vers colonne.ligne */
+const tales=[
+ {tab:['Banque Centrale','Central Bank'],to:'#parcours',
+  big:['J’ai transformé <mark>plus de 500&nbsp;000&nbsp;lignes</mark> en <mark>50&nbsp;indicateurs</mark> prêts à lire.','I turned <mark>more than 500,000 rows</mark> into <mark>50 indicators</mark> ready to read.'],
+  txt:['Stage de 2 mois. J’ai construit toute la chaîne : chargement, entrepôt, calcul et tableau de bord. Elle se lance seule chaque jour.','2-month internship. I built the whole chain: loading, warehouse, calculation and dashboard. It runs by itself every day.'],
+  cols:[[['5 fichiers CSV','5 CSV files','Données brutes','Raw data']],[['SSIS','SSIS','Charge et contrôle','Loads and checks','key']],[['Entrepôt','Warehouse','SQL Server, avec historique','SQL Server, with history','dw']],[['T-SQL','T-SQL','Calcule 50 indicateurs','Computes 50 indicators','key']],[['Power BI','Power BI','Pour les métiers','For business users'],['Cube SSAS','SSAS cube','Pour l’analyse','For analysis']]],
+  links:['0.0-1.0','1.0-2.0','2.0-3.0','3.0-4.0','3.0-4.1']},
+ {tab:['Sougui, e-commerce','Sougui, e-commerce'],to:'#sougui',
+  big:['Des factures scannées aux prédictions&nbsp;: <mark>une plateforme pour 6&nbsp;décideurs</mark>.','From scanned invoices to predictions: <mark>one platform for 6 decision makers</mark>.'],
+  txt:['Projet en équipe de 3, que j’ai coordonné. J’ai travaillé sur les pipelines, l’API, l’interface et la supervision.','A team-of-3 project that I coordinated. I worked on the pipelines, the API, the interface and monitoring.'],
+  cols:[[['CSV et Excel','CSV and Excel','Ventes et achats','Sales and purchases'],['Factures','Invoices','Lues par OCR','Read by OCR'],['Concurrents','Competitors','Web scraping','Web scraping']],[['Talend','Talend','Lancé par Airflow','Run by Airflow','key']],[['Entrepôt','Warehouse','4 tables de faits','4 fact tables','dw']],[['Power BI','Power BI','Un tableau par décideur','One dashboard per user'],['API FastAPI','FastAPI service','24 routes de prédiction','24 prediction routes','key']]],
+  links:['0.0-1.0','0.1-1.0','0.2-1.0','1.0-2.0','2.0-3.0','2.0-3.1']},
+ {tab:['Inetum, ERP','Inetum, ERP'],to:'#inetum',
+  big:['Fini les calculs à la main&nbsp;: <mark>un module de caisse automatique</mark> dans Sage X3.','No more manual sums: <mark>an automatic cash module</mark> inside Sage X3.'],
+  txt:['Stage de 4 mois, en binôme. Les points couleur miel sont les opérations bloquées, car elles dépassent le plafond.','4-month internship, working as a pair. Honey-coloured dots are operations blocked for going over the limit.'],bad:'1.0',
+  cols:[[['Espèces','Cash','Alimentation','Deposit'],['Chèque','Cheque','Alimentation','Deposit']],[['Contrôle','Check','Plafond respecté ?','Under the limit?','key']],[['Solde de caisse','Cash balance','Toujours à jour','Always up to date','dw']],[['Avances','Advances','Règlement','Payment'],['Fournisseurs','Suppliers','Paiement en espèces','Cash payment']]],
+  links:['0.0-1.0','0.1-1.0','1.0-2.0','2.0-3.0','2.0-3.1']}];
+const board=$('show'), pipe=$('pipe'), cv=$('flow'), cx=cv.getContext('2d');
+const css=n=>getComputedStyle(root).getPropertyValue(n).trim(), C={line:css('--sky'),ok:css('--blue'),no:css('--pink')};
+const tank='<svg viewBox="0 0 240 200" preserveAspectRatio="none" aria-hidden="true"><clipPath id="tank"><path d="M3 30v140c0 15 52 27 117 27s117-12 117-27V30z"/></clipPath><path class="cyl" d="M2 30v140c0 16 52 28 118 28s118-12 118-28V30"/><g clip-path="url(#tank)"><path class="lvl" d="M0 60c0 16 54 28 120 28s120-12 120-28v200H0z"/></g><ellipse class="cyl" cx="120" cy="30" rx="118" ry="28"/></svg>';
+let cur=0, geo=[], links=[], dots=[], play=!calm, auto=!calm&&innerWidth>760, seen=true, raf=0, last=0, clock=0, turn=0;
+function draw(){
+  const T=tales[cur], e=en()?1:0;
+  $('tabs').innerHTML=tales.map((x,i)=>`<button class="tab" type="button" aria-pressed="${i===cur}">${t(x.tab)}</button>`).join('');
+  $('result').innerHTML=t(T.big); $('tell').textContent=t(T.txt);
+  $('stages').style.setProperty('--cols',T.cols.map(c=>c[0][4]==='dw'?'minmax(0,1.15fr)':'minmax(0,1fr)').join(' '));
+  $('stages').innerHTML=T.cols.map((c,i)=>`<li>${c.map((n,j)=>`<div class="node ${n[4]||''}" data-n="${i}.${j}">${n[4]==='dw'?tank:''}<b>${n[e]}</b><span>${n[2+e]}</span></div>`).join('')}</li>`).join('');
+  $('more').href=T.to; $('more').textContent=t(['Voir le détail','See the details']);
+  $('pause').textContent=play?t(['Mettre en pause','Pause']):t(['Lancer l’animation','Play the animation']);
+  links=T.links.map(l=>l.split('-')); measure();
+}
+function go2(i,user){cur=i;turn=0;dots=[];if(user)auto=false;board.classList.toggle('auto',auto);board.classList.remove('swap');void board.offsetWidth;board.classList.add('swap');draw();warm();go()}
 function measure(){
-  const o=pipe.getBoundingClientRect(), d=Math.min(2,devicePixelRatio||1), tall=innerWidth<=760;
+  const o=pipe.getBoundingClientRect(), d=Math.min(2,devicePixelRatio||1), tall=innerWidth<=760, N={};
+  all('.node',pipe).forEach(n=>N[n.dataset.n]=n.getBoundingClientRect());
   cv.width=o.width*d;cv.height=o.height*d;cx.setTransform(d,0,0,d,0,0);
-  geo=links.map(([a,b])=>{const A=node[a].getBoundingClientRect(),B=node[b].getBoundingClientRect();
-    const p=tall?[A.left+A.width/2,A.bottom,B.left+B.width/2,B.top]:[A.right,A.top+A.height/2,B.left,B.top+B.height/2];
-    const q=[p[0]-o.left,p[1]-o.top,p[2]-o.left,p[3]-o.top];
-    const m=tall?(q[1]+q[3])/2:(q[0]+q[2])/2;
-    return {a,b,q,c:tall?[q[0],m,q[2],m]:[m,q[1],m,q[3]],tall}});
+  geo=links.map(([a,b])=>{const A=N[a],B=N[b],p=tall?[A.left+A.width/2,A.bottom,B.left+B.width/2,B.top]:[A.right,A.top+A.height/2,B.left,B.top+B.height/2];
+    const q=[p[0]-o.left,p[1]-o.top,p[2]-o.left,p[3]-o.top], m=tall?(q[1]+q[3])/2:(q[0]+q[2])/2;
+    return {q,c:tall?[q[0],m,q[2],m]:[m,q[1],m,q[3]]}});
   paint(0);
 }
 const at=(g,u)=>{const v=1-u,[x0,y0,x1,y1]=g.q,[a,b,c,d]=g.c;return[v*v*v*x0+3*v*v*u*a+3*v*u*u*c+u*u*u*x1,v*v*v*y0+3*v*v*u*b+3*v*u*u*d+u*u*u*y1]};
-function spawn(i,bad){dots.push({i,u:0,v:.38+Math.random()*.16,bad:!!bad})}
+const spawn=(i,bad)=>dots.push({i,u:0,v:.5+Math.random()*.2,bad:!!bad});
+const birth=()=>{const first=links.map((l,i)=>i).filter(i=>links[i][0][0]==='0');spawn(first[Math.floor(Math.random()*first.length)],tales[cur].bad&&Math.random()<.25)};
 function paint(dt){
-  const w=cv.clientWidth,h=cv.clientHeight;cx.clearRect(0,0,w,h);
-  for(const g of geo){const on=lit.has(g.a)&&lit.has(g.b);cx.strokeStyle=on?C.on:C.off;cx.lineWidth=on?1.75:1.25;cx.beginPath();cx.moveTo(g.q[0],g.q[1]);cx.bezierCurveTo(...g.c,g.q[2],g.q[3]);cx.stroke()}
-  for(const p of dots){const g=geo[p.i];if(!g)continue;p.u+=p.v*dt;let [x,y]=at(g,Math.min(1,p.u));let al=1;
-    if(p.bad&&p.u>.72){const k=(p.u-.72)/.28;[x,y]=at(g,.72);y+=k*k*46;al=1-k}
-    cx.globalAlpha=Math.max(0,al);cx.fillStyle=p.bad?C.no:C.ok;cx.beginPath();cx.arc(x,y,p.bad?5.5:5,0,7);cx.fill();cx.globalAlpha=1}
-  const next=[];dots=dots.filter(p=>{if(p.u<1)return true;const g=links[p.i];if(!p.bad)links.forEach(([a],j)=>{if(a===g[1]&&(a!=='dw'||Math.random()<.24))next.push(j)});return false});
-  if(dots.length<90)next.forEach(j=>spawn(j));
+  cx.clearRect(0,0,cv.clientWidth,cv.clientHeight);cx.strokeStyle=C.line;cx.lineWidth=2;
+  for(const g of geo){cx.beginPath();cx.moveTo(g.q[0],g.q[1]);cx.bezierCurveTo(...g.c,g.q[2],g.q[3]);cx.stroke()}
+  for(const p of dots){const g=geo[p.i];if(!g)continue;p.u+=p.v*dt;let [x,y]=at(g,Math.min(1,p.u)),al=1;
+    if(p.bad&&p.u>.7){const k=(p.u-.7)/.3;[x,y]=at(g,.7);y+=k*k*44;al=1-k}
+    cx.globalAlpha=Math.max(0,al);cx.fillStyle=p.bad?C.no:C.ok;cx.beginPath();cx.arc(x,y,p.bad?6:5,0,7);cx.fill();cx.globalAlpha=1}
+  const next=[];dots=dots.filter(p=>{if(p.u<1)return true;if(p.bad||!links[p.i])return false;const out=links.map((l,i)=>i).filter(i=>links[i][0]===links[p.i][1]);if(out.length)next.push(out[Math.floor(Math.random()*out.length)]);return false});
+  next.forEach(i=>spawn(i));
 }
-let clock=0;
+function warm(){if(play)for(let i=0;i<120;i++){if(i%7===0)birth();paint(.05)}}
 function tick(ts){raf=0;const dt=Math.min(.05,(ts-last)/1000||0);last=ts;clock+=dt;
-  if(clock>.2){clock=0;spawn(Math.floor(Math.random()*5),Math.random()<.16)}
-  paint(dt);go()}
+  if(clock>.34){clock=0;birth()}
+  paint(dt);if(auto&&(turn+=dt)>9){go2((cur+1)%tales.length);return}go()}
 function go(){if(!raf&&play&&seen&&!document.hidden)raf=requestAnimationFrame(tick)}
 document.addEventListener('visibilitychange',go);
-function pick(n){sel=n;lit=near();for(const k in node)node[k].setAttribute('aria-pressed',k===n);say();paint(0)}
-function say(){const i=info[sel],p=$('tell');p.textContent='';const b=document.createElement('b');b.textContent=t(i)+(en()?': ':' : ');p.append(b,i[en()?3:2]);
-  $('pause').textContent=play?t(['Mettre l’animation en pause','Pause the animation']):t(['Lancer l’animation','Play the animation'])}
-for(const k in node)node[k].onclick=()=>pick(k);
-$('pause').onclick=()=>{play=!play;pipe.classList.toggle('still',!play);last=performance.now();say();go()};
+$('tabs').onclick=e=>{const b=e.target.closest('.tab');if(b){const i=all('.tab').indexOf(b);go2(i,true);all('.tab')[i].focus()}};
+$('pause').onclick=()=>{play=!play;if(!play)auto=false;board.classList.toggle('auto',auto);board.classList.toggle('still',!play);last=performance.now();draw();go()};
 const sizes=new ResizeObserver(measure);sizes.observe(pipe);
 
 /* ---------- dessins des projets ---------- */
@@ -440,7 +455,7 @@ function show(){
 $('groups').onclick=e=>{const c=e.target.closest('.chip');if(c){tool=c.dataset.k;show()}};
 
 /* ---------- langue, défilement ---------- */
-function setLang(l){root.dataset.lang=l;root.lang=l;$('lang').textContent=l==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',l==='fr'?'Switch to English':'Passer en français');say();skills();all('[data-to]').forEach(n=>n.textContent=num(n,+n.dataset.to))}
+function setLang(l){root.dataset.lang=l;root.lang=l;$('lang').textContent=l==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',l==='fr'?'Switch to English':'Passer en français');draw();skills();all('[data-to]').forEach(n=>n.textContent=num(n,+n.dataset.to))}
 const num=(n,v)=>Math.round(v).toLocaleString(en()?'en-GB':'fr-FR').replace(/\s/g,'\u00a0')+(n.dataset.plus||'');
 $('lang').onclick=()=>{const l=en()?'fr':'en';setLang(l);try{localStorage.setItem('lang',l)}catch{}};
 $('copy').onclick=async()=>{const b=$('copy'),old=b.innerHTML;try{await navigator.clipboard.writeText('chahnezelbez@gmail.com');b.textContent=t(['Adresse copiée','Address copied'])}catch{b.textContent='chahnezelbez@gmail.com'}setTimeout(()=>b.innerHTML=old,1800)};
@@ -453,9 +468,7 @@ const watch=new IntersectionObserver(es=>es.forEach(e=>{
 const menu=new IntersectionObserver(es=>es.forEach(e=>all(`.top nav a[href="#${e.target.id}"]`).forEach(a=>a.classList.toggle('here',e.isIntersecting))),{rootMargin:'-45% 0px -50% 0px'});
 all('section[id]').forEach(s=>menu.observe(s));
 let saved='fr';try{saved=localStorage.getItem('lang')||'fr'}catch{}
-setLang(saved==='en'?'en':'fr');pick('dw');measure();
-if(!calm)for(let i=0;i<70;i++){if(i%4===0)spawn(Math.floor(Math.random()*5),Math.random()<.16);paint(.05)}
-go();
+setLang(saved==='en'?'en':'fr');board.classList.toggle('auto',auto);board.classList.toggle('still',!play);warm();go();
 }
 </script>
 </body>
