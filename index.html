@@ -154,6 +154,7 @@ html[data-lang=fr] [lang=en],html[data-lang=en] [lang=fr]{display:none!important
         <div><b>50</b><span><span lang="fr">indicateurs calculés</span><span lang="en">indicators computed</span></span></div>
         <div><b>5</b><span><span lang="fr">sources intégrées</span><span lang="en">sources integrated</span></span></div>
       </div>
+      <p class="code"><a href="https://github.com/chahnezelbez/Integration-Services-Project1" target="_blank" rel="noopener"><span lang="fr">Voir le code<span class="vh"> de ETL SSIS</span></span><span lang="en">View the code<span class="vh"> for ETL SSIS</span></span> ↗</a></p>
     </div>
     <ul class="dots">
       <li><span lang="fr">Flux ETL avec journalisation et gestion des erreurs, relançables sans doublon.</span><span lang="en">ETL flows with logging and error handling, safe to run again without duplicates.</span></li>
@@ -182,6 +183,8 @@ html[data-lang=fr] [lang=en],html[data-lang=en] [lang=fr]{display:none!important
 .proj>li:first-child{border-top:2px solid var(--ink)}
 .proj h3{font-size:clamp(24px,2.6vw,30px)}
 .proj dl{margin:0;display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px 16px}.proj dt{color:var(--soft);font-size:15px}.proj dd{margin:0}
+.code{margin-top:16px}.code a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .stack{margin-top:14px;font-weight:600;font-size:15px}
 @media(max-width:760px){.proj>li,.proj dl{grid-template-columns:minmax(0,1fr)}.proj dl{gap:2px}.proj dd{margin-bottom:12px}}
 </style>
@@ -197,9 +200,9 @@ html[data-lang=fr] [lang=en],html[data-lang=en] [lang=fr]{display:none!important
     <li><div><h3>Sougui</h3><p class="when"><span lang="fr">Plateforme data pour l’e-commerce. Projet d’équipe, 2026</span><span lang="en">Data platform for e-commerce. Team project, 2026</span></p></div>
       <div><dl>
         <dt><span lang="fr">Problème</span><span lang="en">Problem</span></dt><dd><span lang="fr">Les données étaient dispersées entre des fichiers CSV et Excel, le web et des documents papier.</span><span lang="en">Data was scattered across CSV and Excel files, the web and paper documents.</span></dd>
-        <dt><span lang="fr">Mon rôle</span><span lang="en">My role</span></dt><dd><span lang="fr">J’ai coordonné l’équipe et développé des pipelines Talend orchestrés avec Airflow et n8n.</span><span lang="en">I coordinated the team and developed Talend pipelines orchestrated with Airflow and n8n.</span></dd>
+        <dt><span lang="fr">Mon rôle</span><span lang="en">My role</span></dt><dd><span lang="fr">J’ai coordonné l’équipe et développé des pipelines Talend orchestrés avec Airflow et n8n. J’ai aussi mis en place l’API FastAPI, l’interface Angular et la supervision avec Prometheus et Grafana.</span><span lang="en">I coordinated the team and developed Talend pipelines orchestrated with Airflow and n8n. I also set up the FastAPI service, the Angular interface and monitoring with Prometheus and Grafana.</span></dd>
         <dt><span lang="fr">Résultat</span><span lang="en">Outcome</span></dt><dd><span lang="fr">Un entrepôt à 4 tables de faits, des tableaux de bord Power BI et des modèles prédictifs supervisés.</span><span lang="en">A warehouse with 4 fact tables, Power BI dashboards and monitored predictive models.</span></dd>
-      </dl><p class="stack">Talend, Airflow, n8n, Power BI, FastAPI, MLflow, Grafana, Keycloak</p></div></li>
+      </dl><p class="stack">Talend, Airflow, n8n, Power BI, FastAPI, Angular, MLflow, Prometheus, Grafana, Keycloak</p><p class="code"><a href="https://github.com/chahnezelbez/Esprit-PABI-4BI5-2026-Ecommerce/tree/bi-innovateurs" target="_blank" rel="noopener"><span lang="fr">Voir le code<span class="vh"> de Sougui</span></span><span lang="en">View the code<span class="vh"> for Sougui</span></span> ↗</a></p></div></li>
     <li><div><h3>Superstore</h3><p class="when"><span lang="fr">Prédiction des ventes. Projet d’équipe, novembre à décembre 2025</span><span lang="en">Sales prediction. Team project, November to December 2025</span></p></div>
       <div><dl>
         <dt><span lang="fr">Problème</span><span lang="en">Problem</span></dt><dd><span lang="fr">Comprendre les ventes et la rentabilité, et comparer plusieurs modèles.</span><span lang="en">Understand sales and profitability, and compare several models.</span></dd>
@@ -207,8 +210,9 @@ html[data-lang=fr] [lang=en],html[data-lang=en] [lang=fr]{display:none!important
       </dl><p class="stack">Python, Pandas, Scikit-learn, Streamlit</p></div></li>
     <li><div><h3>EutopiaVents</h3><p class="when"><span lang="fr">Gestion d’événements. Projet d’équipe, 2025</span><span lang="en">Event management. Team project, 2025</span></p></div>
       <div><dl>
-        <dt><span lang="fr">Mon rôle</span><span lang="en">My role</span></dt><dd><span lang="fr">Module de gestion des lieux, avec carte, avis, analyse de sentiments et tableau de bord.</span><span lang="en">Venue management module, with map, reviews, sentiment analysis and dashboard.</span></dd>
-      </dl><p class="stack">Symfony, JavaFX, OpenStreetMap</p></div></li>
+        <dt><span lang="fr">Mon rôle</span><span lang="en">My role</span></dt><dd><span lang="fr">J’ai développé le module de gestion des lieux, d’abord en JavaFX puis en Symfony : catégories, photos, recherche par filtres et avis des clients.</span><span lang="en">I developed the venue management module, first in JavaFX then in Symfony: categories, photos, filtered search and customer reviews.</span></dd>
+        <dt><span lang="fr">Résultat</span><span lang="en">Outcome</span></dt><dd><span lang="fr">Une réservation qui vérifie la disponibilité, calcule le prix et envoie un e-mail de confirmation, une aide à la rédaction des avis avec l’IA Gemini, et un tableau de bord avec rapport PDF.</span><span lang="en">Bookings that check availability, compute the price and send a confirmation email, AI-assisted review writing with Gemini, and a dashboard with a PDF report.</span></dd>
+      </dl><p class="stack">Symfony, PHP, Doctrine, MySQL, JavaFX, API Gemini</p><p class="code"><a href="https://github.com/MedKossayBrahim/EutopiaVents/tree/chahnez" target="_blank" rel="noopener"><span lang="fr">Voir le code (application JavaFX)</span><span lang="en">View the code (JavaFX app)</span> ↗</a></p></div></li>
   </ul>
 </section>
 
